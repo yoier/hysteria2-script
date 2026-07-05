@@ -122,6 +122,7 @@ if ! head -n 1 "/etc/rc.local" | grep -q '^#!'; then
 fi
 iptables -t nat -L|grep "$scope"
 cat /etc/rc.local|grep "$scope"
+chmod +x /etc/rc.local
 else
 LOG r "Has same scope"
 fi
