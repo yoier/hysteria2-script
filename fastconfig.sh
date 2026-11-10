@@ -213,7 +213,7 @@ cache-persist no
 prefetch-domain yes
 force-qtype-SOA 28 65
 rr-ttl-min 300
-speed-check-mode ping,tcp:443,tcp:80
+speed-check-mode ping,tcp:80,tcp:443
 response-mode first-ping
 server-tls 1.1.1.1:853
 server-tls 1.0.0.1:853
