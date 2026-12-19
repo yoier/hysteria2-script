@@ -204,10 +204,10 @@ fi
 LOG g "Enable smartdns?(y/n(default))"
 read xx4
 if [[ $xx4 == "y" ]];then
-curl -L -O https://github.com/pymumu/smartdns/releases/download/Release48.1/smartdns.1.2026.06.07-1153.x86_64-debian-all.deb
+curl -L -O https://github.com/pymumu/smartdns/releases/download/Release48.5/smartdns.1.2026.11.20-0147.x86_64-debian-all.deb
 dpkg -i smartdns*.deb
 cat << EOF > /etc/smartdns/smartdns.conf
-bind-tcp 127.0.0.1:53
+bind-tcp 127.8.8.8:53
 cache-size 4096
 cache-persist no
 prefetch-domain yes
